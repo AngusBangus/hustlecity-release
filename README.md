@@ -1,4 +1,4 @@
-<p align="center"><img src="art/banner.png" alt="HustleCity. Start with a phone and a few grams. End up running the city." width="100%"></p>
+<p align="center"><img src="art/cover.png" alt="HustleCity. Start with a phone and a few grams. End up running the city. Take rival turf, buy trap houses, set up labs, wash the money, survive police raids, work the corners." width="100%"></p>
 
 <p align="center"><b>A drug empire mod for GTA VI on PC</b><br>Single player only. Free. Changes no game files.</p>
 
