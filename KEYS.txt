@@ -1,0 +1,18 @@
+HUSTLECITY KEYS (Num Lock on)
+
+Numpad 0          TRAP app: open, close, back
+Numpad 1          The pack: what you carry
+Numpad 3          Your files: people, gangs, hits, log
+Numpad 2 4 5 6 8  Move and pick in lists
+Numpad .          Book a customer's text for later
+Numpad *, Pause   Mark a bug in the log
+Y                 Yes to a text
+I                 Ignore a text, or cancel a hand-over
+Ctrl + O          Dealing on and off
+Hold E            Hand over, or talk when it says so
+Right click + E   Question a gang man you hold at gunpoint
+K                 Load an import at the back of your car
+Up, Down (hold)   Car windows up and down. In the cinematic view, Down takes you out of it
+
+In the pack and your files: mouse, left click picks, right click goes back.
+Or arrows, Space to pick, Ctrl to go back.

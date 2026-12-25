@@ -1,0 +1,20 @@
+HUSTLECITY 0.1.0 - CREDITS AND LICENCES
+
+HustleCity is based on VICEHUSTLING by sylvester, and has been changed a great deal.
+  VICEHUSTLING is Copyright (c) 2026 sylvester, CC BY-NC 4.0.
+  HustleCity is shared under the same terms: CC BY-NC 4.0. Credit the authors, no commercial use.
+  https://creativecommons.org/licenses/by-nc/4.0/
+
+Perpetuity by wShimp (github.com/wShimp/Perpetuity), MIT.
+  The rivals who remember you are adapted from it. licenses\Perpetuity-MIT.txt
+
+Barlow, the font in the pages. licenses\Barlow-font.txt
+
+K9-VI by DutchxArms: the idea for the police dog, and which dog it is. No code of it is in here.
+
+Made with VISE. Total Pain, Outfit Bag and the other mods it gets along with belong to their authors
+and are not included.
+
+HustleCity-TrafficStops, a separate download, is a changed version of Sorry Officer! by Keiran Ross
+  (github.com/keiranross/SorryOfficer), GPL-3.0 like the original, with its source.
+Mods by other people that we like are in GREAT-MODS.txt. None of them are included.

@@ -1,0 +1,11 @@
+name: An idea
+description: Something you would like to see in HustleCity
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and why would it make the game better?
+    validations:
+      required: true

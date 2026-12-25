@@ -1,0 +1,11 @@
+HUSTLECITY 0.1.0
+Based on VICEHUSTLING, Copyright (c) 2026 sylvester. Changed.
+
+Licensed under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0).
+You may copy, share and adapt it, as long as you give credit, link to the licence, say if you changed
+anything, and do not use it for commercial purposes.
+Full text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Parts under other licences are named in CREDITS.txt.
+The mod comes "as is", with no warranty. Fan-made; not made or endorsed by Rockstar Games or Take-Two
+Interactive. The licence covers the mod's own files only, not the game, VISE or VODKA.
