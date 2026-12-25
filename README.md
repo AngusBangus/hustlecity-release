@@ -12,7 +12,7 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 
 <p align="center"><img src="art/app.png" alt="Four pages of the TRAP app: Stash, Spots, Empire and Messages" width="100%"></p>
 
-**TRAP** is an app on the game's own phone. Everything you see above is what it looks like in the game.
+**TRAP** is an app on the game's own phone. These pages come straight from the mod, with made-up customers and numbers.
 
 ## What you'll be doing
 
@@ -41,9 +41,8 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 
 ## What you need
 
-| | |
+| Game | GTA VI build 1.0.2.1 on PC, through VODKA (made and played on 0.9.2) |
 |---|---|
-| **Game** | GTA VI build 1.0.2.1 on PC, through VODKA (made and played on 0.9.2) |
 | **VISE** | Made and played on 0.9.8 |
 | **ViceHustling** | Has to be uninstalled first. HustleCity is built on it, and the two can't run together |
 
