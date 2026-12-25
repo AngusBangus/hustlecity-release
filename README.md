@@ -43,7 +43,7 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 
 | Game | GTA VI build 1.0.2.1 on PC, through VODKA (made and played on 0.9.2) |
 |---|---|
-| **VISE** | Made and played on 0.9.8 |
+| **[VISE](https://github.com/letilav0/VISE/releases/latest)** | Made and played on 0.9.8 |
 | **ViceHustling** | Has to be uninstalled first. HustleCity is built on it, and the two can't run together |
 
 ## Install
