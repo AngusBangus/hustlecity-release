@@ -32,6 +32,6 @@ Press Numpad * the moment you see it. Close the game, run `Report a bug.bat`, an
 ## Credits
 Based on ViceHustling by sylvester (CC BY-NC 4.0), and changed a great deal. The rivals are adapted from Perpetuity by wShimp (MIT). Everything else is in `CREDITS.txt`. HustleCity is shared under CC BY-NC 4.0: credit the authors, no commercial use.
 
-Traffic stops are a separate download: a changed version of Sorry Officer! by Keiran Ross, GPL-3.0 with its source.
+Want the police to pull you over? Get [Sorry Officer!](https://github.com/keiranross/SorryOfficer) by Keiran Ross from his own page and add it. More mods we like are in `GREAT-MODS.txt`.
 
 Fan-made. Not made or endorsed by Rockstar Games or Take-Two Interactive.

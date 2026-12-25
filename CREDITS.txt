@@ -15,6 +15,4 @@ K9-VI by DutchxArms: the idea for the police dog, and which dog it is. No code o
 Made with VISE. Total Pain, Outfit Bag and the other mods it gets along with belong to their authors
 and are not included.
 
-HustleCity-TrafficStops, a separate download, is a changed version of Sorry Officer! by Keiran Ross
-  (github.com/keiranross/SorryOfficer), GPL-3.0 like the original, with its source.
 Mods by other people that we like are in GREAT-MODS.txt. None of them are included.
