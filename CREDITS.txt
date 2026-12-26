@@ -1,4 +1,4 @@
-HUSTLECITY 0.1.0 - CREDITS AND LICENCES
+HUSTLECITY 0.1.1 - CREDITS AND LICENCES
 
 HustleCity is based on VICEHUSTLING by sylvester, and has been changed a great deal.
   VICEHUSTLING is Copyright (c) 2026 sylvester, CC BY-NC 4.0.
@@ -8,11 +8,16 @@ HustleCity is based on VICEHUSTLING by sylvester, and has been changed a great d
 Perpetuity by wShimp (github.com/wShimp/Perpetuity), MIT.
   The rivals who remember you are adapted from it. licenses\Perpetuity-MIT.txt
 
+Outfit-Bag by 1FalseMemory (github.com/1FalseMemory/Outfit-Bag), MIT.
+  The outfit bag is a changed version of his. licenses\Outfit-Bag-MIT.txt
+
 Barlow, the font in the pages. licenses\Barlow-font.txt
 
 K9-VI by DutchxArms: the idea for the police dog, and which dog it is. No code of it is in here.
 
-Made with VISE. Total Pain, Outfit Bag and the other mods it gets along with belong to their authors
+"Add our subwoofer changes" works on Subwoofer++ by Azzerrtix. His mod is not in here: you get it from his page.
+
+Made with VISE. Total Pain and the other mods it gets along with belong to their authors
 and are not included.
 
 Mods by other people that we like are in GREAT-MODS.txt. None of them are included.

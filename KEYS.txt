@@ -11,6 +11,8 @@ I                 Ignore a text, or cancel a hand-over
 Ctrl + O          Dealing on and off
 Hold E            Hand over, or talk when it says so
 Right click + E   Question a gang man you hold at gunpoint
+F2                Outfit bag: open it, change clothes, pick its style
+B                 Outfit bag: take it out of an open trunk, or put it back
 K                 Load an import at the back of your car
 Up, Down (hold)   Car windows up and down. In the cinematic view, Down takes you out of it
 

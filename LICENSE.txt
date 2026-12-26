@@ -1,4 +1,4 @@
-HUSTLECITY 0.1.0
+HUSTLECITY 0.1.1
 Based on VICEHUSTLING, Copyright (c) 2026 sylvester. Changed.
 
 Licensed under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0).
