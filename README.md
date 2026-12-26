@@ -2,7 +2,7 @@
 
 <p align="center"><b>A drug empire mod for GTA VI on PC</b><br>Single player only. Free. Changes no game files.</p>
 
-<p align="center"><a href="../../releases">Download</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="KEYS.txt">Keys</a> &nbsp;·&nbsp; <a href="../../issues/new/choose">Report a bug</a></p>
+<p align="center"><a href="dist/HustleCity-0.1.1.zip">Download 0.1.1</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="KEYS.txt">Keys</a> &nbsp;·&nbsp; <a href="../../issues/new/choose">Report a bug</a></p>
 
 Your phone buzzes. Somebody wants fourteen grams, same spot as last time. You make the drop, pocket the cash, and by the end of the week you need a second pair of hands.
 
@@ -49,7 +49,7 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 ## Install
 
 1. **Back up your save.** This is a beta.
-2. Download the zip from [Releases](../../releases) and unzip all of it.
+2. Download [HustleCity-0.1.1.zip](dist/HustleCity-0.1.1.zip) and unzip all of it.
 3. Close the game and double-click `Install.bat`.
 4. Start the game, turn Num Lock on, and take out your phone.
 
