@@ -1,4 +1,4 @@
-HUSTLECITY 0.1.1 - CREDITS AND LICENCES
+HUSTLECITY 0.1.2 - CREDITS AND LICENCES
 
 HustleCity is based on VICEHUSTLING by sylvester, and has been changed a great deal.
   VICEHUSTLING is Copyright (c) 2026 sylvester, CC BY-NC 4.0.

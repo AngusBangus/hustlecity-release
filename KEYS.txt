@@ -1,6 +1,8 @@
 HUSTLECITY KEYS (Num Lock on)
 
-Numpad 0          TRAP app: open, close, back
+Numpad 0          TRAP app: back (open it on your phone, last icon)
+Hold Mouse 5      The wheel: talk and sell, texts, pack, files, TRAP, bandage. Point, let go
+U                 Put on a bandage
 Numpad 1          The pack: what you carry
 Numpad 3          Your files: people, gangs, hits, log
 Numpad 2 4 5 6 8  Move and pick in lists

@@ -2,7 +2,7 @@
 
 <p align="center"><b>A drug empire mod for GTA VI on PC</b><br>Single player only. Free. Changes no game files.</p>
 
-<p align="center"><a href="dist/HustleCity-0.1.1.zip">Download 0.1.1</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="KEYS.txt">Keys</a> &nbsp;·&nbsp; <a href="../../issues/new/choose">Report a bug</a></p>
+<p align="center"><a href="dist/HustleCity-0.1.2.zip">Download 0.1.2</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="KEYS.txt">Keys</a> &nbsp;·&nbsp; <a href="../../issues/new/choose">Report a bug</a></p>
 
 Your phone buzzes. Somebody wants fourteen grams, same spot as last time. You make the drop, pocket the cash, and by the end of the week you need a second pair of hands.
 
@@ -43,13 +43,13 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 
 | Game | GTA VI build 1.0.2.1 on PC, through VODKA (made and played on 0.9.2) |
 |---|---|
-| **[VISE](https://github.com/letilav0/VISE/releases/latest)** | Made and played on 0.9.8 |
+| **[VISE](https://github.com/letilav0/VISE/releases/latest)** | Made and played on 1.1.0 |
 | **ViceHustling** | Has to be uninstalled first. HustleCity is built on it, and the two can't run together |
 
 ## Install
 
 1. **Back up your save.** This is a beta.
-2. Download [HustleCity-0.1.1.zip](dist/HustleCity-0.1.1.zip) and unzip all of it.
+2. Download [HustleCity-0.1.2.zip](dist/HustleCity-0.1.2.zip) and unzip all of it.
 3. Close the game and double-click `Install.bat`.
 4. Start the game, turn Num Lock on, and take out your phone.
 
