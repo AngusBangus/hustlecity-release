@@ -1,4 +1,4 @@
-HUSTLECITY 0.1.2 - CREDITS AND LICENCES
+HUSTLECITY 0.2.0 - CREDITS AND LICENCES
 
 HustleCity is based on VICEHUSTLING by sylvester, and has been changed a great deal.
   VICEHUSTLING is Copyright (c) 2026 sylvester, CC BY-NC 4.0.
@@ -11,13 +11,24 @@ Perpetuity by wShimp (github.com/wShimp/Perpetuity), MIT.
 Outfit-Bag by 1FalseMemory (github.com/1FalseMemory/Outfit-Bag), MIT.
   The outfit bag is a changed version of his. licenses\Outfit-Bag-MIT.txt
 
-Barlow, the font in the pages. licenses\Barlow-font.txt
+Barlow Semi Condensed, the font in the pages, by Jeremy Tribby and the Barlow Project Authors
+  (github.com/jpt/barlow), SIL Open Font License 1.1. licenses\Barlow-font.txt
+The speedometer's digits are drawn with Inter by Rasmus Andersson (rsms.me/inter), SIL Open Font License 1.1.
+
+Tabler Icons by Pawel Kuna (tabler.io/icons), MIT: the icons on the wheel. licenses\Tabler-Icons-MIT.txt
 
 K9-VI by DutchxArms: the idea for the police dog, and which dog it is. No code of it is in here.
+More ideas, no code: Daypack by Maxello1 (one bag you work out of), YN Simulator (injuries), Gun Locker by shuwarida.
+The street names were collected with Street Names by DarthPotato.
 
 "Add our subwoofer changes" works on Subwoofer++ by Azzerrtix. His mod is not in here: you get it from his page.
 
 Made with VISE. Total Pain and the other mods it gets along with belong to their authors
 and are not included.
+
+Sorry Officer! by Keiran Ross (github.com/keiranross/SorryOfficer), GPL-3.0.
+  The traffic stops are a changed version of it: files\scripts\hc_trafficstops.luau and files\scripts\lib\hc_so_looks.luau,
+  with their full source. These two files are GPL-3.0 like the original, not CC BY-NC. licenses\SorryOfficer-GPL-3.0.txt
+  They load three small files of ours, which are MIT: hc_road, hc_dark and hc_flies. licenses\HustleCity-helpers-MIT.txt
 
 Mods by other people that we like are in GREAT-MODS.txt. None of them are included.

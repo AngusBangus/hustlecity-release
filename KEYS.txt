@@ -1,8 +1,10 @@
 HUSTLECITY KEYS (Num Lock on)
 
-Numpad 0          TRAP app: back (open it on your phone, last icon)
-Hold Mouse 5      The wheel: talk and sell, texts, pack, files, TRAP, bandage. Point, let go
+Hold Mouse 5      The wheel: talk and sell, texts, pack, files, TRAP, a bandage. Move the mouse, let go
+Mouse 4           On foot, with an automatic: Auto, Burst, Semi. Tap it
 U                 Put on a bandage
+
+Numpad 0          TRAP app: back (open it on your phone, last icon)
 Numpad 1          The pack: what you carry
 Numpad 3          Your files: people, gangs, hits, log
 Numpad 2 4 5 6 8  Move and pick in lists
@@ -13,6 +15,8 @@ I                 Ignore a text, or cancel a hand-over
 Ctrl + O          Dealing on and off
 Hold E            Hand over, or talk when it says so
 Right click + E   Question a gang man you hold at gunpoint
+Ctrl twice        Roll (with Total Pain installed)
+Shift + Space x2  Dive (with Total Pain installed)
 F2                Outfit bag: open it, change clothes, pick its style
 B                 Outfit bag: take it out of an open trunk, or put it back
 K                 Load an import at the back of your car

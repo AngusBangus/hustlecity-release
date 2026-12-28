@@ -1,8 +1,8 @@
-<p align="center"><img src="art/cover.png" alt="HustleCity. Start with a phone and a few grams. End up running the city. Take rival turf, buy trap houses, set up labs, wash the money, survive police raids, work the corners." width="100%"></p>
+<p align="center"><img src="art/banner.png" alt="HustleCity. Start with a phone and a few grams. End up running the city." width="100%"></p>
 
 <p align="center"><b>A drug empire mod for GTA VI on PC</b><br>Single player only. Free. Changes no game files.</p>
 
-<p align="center"><a href="dist/HustleCity-0.1.2.zip">Download 0.1.2</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="KEYS.txt">Keys</a> &nbsp;·&nbsp; <a href="../../issues/new/choose">Report a bug</a></p>
+<p align="center"><a href="../../releases">Download</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="KEYS.txt">Keys</a> &nbsp;·&nbsp; <a href="../../issues/new/choose">Report a bug</a></p>
 
 Your phone buzzes. Somebody wants fourteen grams, same spot as last time. You make the drop, pocket the cash, and by the end of the week you need a second pair of hands.
 
@@ -13,6 +13,12 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 <p align="center"><img src="art/app.png" alt="Four pages of the TRAP app: Stash, Spots, Empire and Messages" width="100%"></p>
 
 **TRAP** is an app on the game's own phone. These pages come straight from the mod, with made-up customers and numbers.
+
+**New here? Read the [guide](GUIDE.md)**: your first sale in fifteen minutes, then cooking, turf, fronts and staying out of jail. Quick answers are in the [FAQ](FAQ.md).
+
+## Don't like a part? Turn it off
+
+Take out your phone, open **TRAP** and press Left once: that is the **Settings** page. Injuries, the speedometer and the brake lights at a stop each have a switch. With injuries off you have the game's own health. It works at once, and updates leave it as you set it. The outfit bag's shop pins have their own switch: open the bag with `F2` and press `6`.
 
 ## What you'll be doing
 
@@ -49,7 +55,7 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 ## Install
 
 1. **Back up your save.** This is a beta.
-2. Download [HustleCity-0.1.2.zip](dist/HustleCity-0.1.2.zip) and unzip all of it.
+2. Download the zip from [Releases](../../releases) and unzip all of it.
 3. Close the game and double-click `Install.bat`.
 4. Start the game, turn Num Lock on, and take out your phone.
 
@@ -57,7 +63,7 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 
 ## Good with it
 
-**[Sorry Officer!](https://github.com/keiranross/SorryOfficer)** by Keiran Ross makes the police pull you over. Double-click `Add Sorry Officer.bat` and it gets the mod from his own page and puts it in for you. More mods we like are in `GREAT-MODS.txt`.
+Traffic stops are in the main download now, our changed version of **[Sorry Officer!](https://github.com/keiranross/SorryOfficer)** by Keiran Ross. Don't run the two side by side: `Install.bat` asks before it sets the original aside. More mods we like are in `GREAT-MODS.txt`.
 
 ## Found a bug?
 

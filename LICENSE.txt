@@ -1,4 +1,4 @@
-HUSTLECITY 0.1.2
+HUSTLECITY 0.2.0
 Based on VICEHUSTLING, Copyright (c) 2026 sylvester. Changed.
 
 Licensed under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0).
@@ -6,6 +6,10 @@ You may copy, share and adapt it, as long as you give credit, link to the licenc
 anything, and do not use it for commercial purposes.
 Full text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
 
+Not under this licence: files\scripts\hc_trafficstops.luau and files\scripts\lib\hc_so_looks.luau. They are a changed
+version of Sorry Officer! by Keiran Ross and are under the GNU General Public License 3.0, see licenses\SorryOfficer-GPL-3.0.txt.
+Three small files of ours are under the MIT licence instead, so that the traffic stops may use them: hc_road.luau, hc_dark.luau and
+hc_flies.luau in files\scripts\lib, see licenses\HustleCity-helpers-MIT.txt.
 Parts under other licences are named in CREDITS.txt.
 The mod comes "as is", with no warranty. Fan-made; not made or endorsed by Rockstar Games or Take-Two
 Interactive. The licence covers the mod's own files only, not the game, VISE or VODKA.
