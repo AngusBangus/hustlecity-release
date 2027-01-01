@@ -1,16 +1,20 @@
 # Questions players ask
 
-For HustleCity 0.2.0. Something missing? [Ask here](../../issues/new/choose).
+For HustleCity 0.2.5. Something missing? [Ask here](../../issues/new/choose).
 
 ## Can I turn off the bleeding and the health rules?
 
 Yes. Take out your phone, open **TRAP** and press **Left** once. That page is **Settings**. Turn **Injuries** off and you have the game's own health back: it brings you back to half by itself, food and medicine do the rest, nothing bleeds, and there is no hospital bill.
 
-Go down and you still wake up at a hospital, without the cash you had on you.
+Go down and you still wake up at a hospital, without the cash you had on you. **Waking up at a hospital** has a row of its own.
 
 ## The speedometer is in my way. Can I hide it?
 
-Yes, on the same Settings page. **Brake lights at a stop** has a switch there too. Both work at once, and an update leaves them as you set them.
+Yes, on the same Settings page. Nearly every part has its own row there. A switch works at once, and an update leaves it as you set it.
+
+## Can I turn the whole mod off for a while?
+
+Yes. **The whole mod** is the first row of the Settings page. Off, you have the game as it came. Turn it on again and every part is as you had it; your money, stock, turf and people are kept.
 
 ## How do I get the outfit bag's shops off my map?
 
@@ -32,7 +36,15 @@ In five of them: Star Island Mansion, Belville House, Salton House, Lake Tallalo
 
 ## Is there a version in my language?
 
-Only English for now. Russian is being worked on, and Chinese is on the list.
+English, and a start in Russian: double-click `Language.bat` in the folder you unzipped and pick a number. The pages that are drawn by the mod, like TRAP, and whatever is not translated yet stay English. An update keeps your choice.
+
+## Where did my people's messages go?
+
+Into **Burner**, an app of its own on your phone, since 0.2.5. The game's own Messages is only the game's again. You can answer there, or with `Y` and `I` as before.
+
+## None of my scripts load any more
+
+VISE loads none at all when there are more `.luau` files in `scripts` than `max_scripts` in `vise.ini` allows, and `vise.log` says so. `Install.bat` counts them and raises that number when it has to. If you add more mods later, raise it yourself under `[luau]`; 256 is the most VISE takes.
 
 ## Do I lose my progress when I update?
 

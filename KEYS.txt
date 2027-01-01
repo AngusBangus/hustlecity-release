@@ -1,6 +1,7 @@
 HUSTLECITY KEYS (Num Lock on)
 
 Hold Mouse 5      The wheel: talk and sell, texts, pack, files, TRAP, a bandage. Move the mouse, let go
+                  Controller: hold RB and press D-pad down, point with the right stick, let go
 Mouse 4           On foot, with an automatic: Auto, Burst, Semi. Tap it
 U                 Put on a bandage
 
@@ -15,11 +16,11 @@ I                 Ignore a text, or cancel a hand-over
 Ctrl + O          Dealing on and off
 Hold E            Hand over, or talk when it says so
 Right click + E   Question a gang man you hold at gunpoint
-Ctrl twice        Roll (with Total Pain installed)
+Right click + X   Roll (with Total Pain installed)
 Shift + Space x2  Dive (with Total Pain installed)
 F2                Outfit bag: open it, change clothes, pick its style
 B                 Outfit bag: take it out of an open trunk, or put it back
-K                 Load an import at the back of your car
+K                 Load an import, or a load from a gang's house, at the back of your car
 Up, Down (hold)   Car windows up and down. In the cinematic view, Down takes you out of it
 
 In the pack and your files: mouse, left click picks, right click goes back.

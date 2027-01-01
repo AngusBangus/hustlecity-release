@@ -18,7 +18,7 @@ That's how it starts. Then come the corners, the crew, the trap houses, and a la
 
 ## Don't like a part? Turn it off
 
-Take out your phone, open **TRAP** and press Left once: that is the **Settings** page. Injuries, the speedometer and the brake lights at a stop each have a switch. With injuries off you have the game's own health. It works at once, and updates leave it as you set it. The outfit bag's shop pins have their own switch: open the bag with `F2` and press `6`.
+Take out your phone, open **TRAP** and press Left once: that is the **Settings** page. The first row turns the whole mod off and on again, and below it nearly every part has its own: injuries, fist fights, robbers, gang wars, traffic stops, orders, the speedometer and so on. With injuries off you have the game's own health. It works at once, and updates leave it as you set it. The outfit bag's shop pins have their own switch: open the bag with `F2` and press `6`.
 
 ## What you'll be doing
 
@@ -37,7 +37,7 @@ Take out your phone, open **TRAP** and press Left once: that is the **Settings**
 </tr>
 <tr>
 <td><img src="art/tiles/plug.png" width="56" alt=""></td><td><b>The Plug</b><br>Your supplier. Sometimes a drug runs dry, and the price goes up.</td>
-<td><img src="art/tiles/turf.png" width="56" alt=""></td><td><b>Turf</b><br>Pay for a block, supply it, or take it.</td>
+<td><img src="art/tiles/turf.png" width="56" alt=""></td><td><b>Turf</b><br>Pay for a block, supply it, or take it. Take a gang's last one and its house is open.</td>
 </tr>
 <tr>
 <td><img src="art/tiles/rival.png" width="56" alt=""></td><td><b>Rivals who remember</b><br>Some want blood. Others were only sent, and you can talk them round.</td>
@@ -47,19 +47,19 @@ Take out your phone, open **TRAP** and press Left once: that is the **Settings**
 
 ## What you need
 
-| Game | GTA VI build 1.0.2.1 on PC, through VODKA (made and played on 0.9.2) |
+| Game | GTA VI build 1.0.2.1 on PC, through [VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases) (made and played on 1.1.5) |
 |---|---|
-| **[VISE](https://github.com/letilav0/VISE/releases/latest)** | Made and played on 1.1.0 |
+| **[VISE](https://github.com/letilav0/VISE/releases/latest)** | Made and played on 1.2.1 |
 | **ViceHustling** | Has to be uninstalled first. HustleCity is built on it, and the two can't run together |
 
 ## Install
 
 1. **Back up your save.** This is a beta.
 2. Download the zip from [Releases](../../releases) and unzip all of it.
-3. Close the game and double-click `Install.bat`.
+3. Close the game and its launcher, and double-click `Install.bat`. It finds VODKA by itself, or asks you to drag the folder in.
 4. Start the game, turn Num Lock on, and take out your phone.
 
-**Updating** works the same way, and your progress is kept. **`Uninstall.bat`** takes it out and puts back what was there before.
+**Updating** works the same way, and your progress is kept. Files of the older version are moved to `backup\HustleCity`. If you have so many scripts that VISE would stop loading them, `Install.bat` raises its limit and keeps your old `vise.ini`. **`Uninstall.bat`** takes it out and puts back what was there before.
 
 ## Good with it
 

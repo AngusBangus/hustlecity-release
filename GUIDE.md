@@ -1,6 +1,6 @@
 # How to get the most out of HustleCity
 
-For version 0.2.0, with mouse and keyboard. Do the first fifteen minutes, then come back for the rest when you need it.
+For version 0.2.5, with mouse and keyboard. Do the first fifteen minutes, then come back for the rest when you need it.
 
 ## Contents
 
@@ -38,7 +38,6 @@ Turn Num Lock on, and have a few hundred dollars in BuckMe. That is where the Pl
 **Good to know**
 - At your first rank nobody asks for more than 7 grams at a time, so small and steady is how it goes.
 - **Post up** on the Orders page brings people to you instead, one every few seconds, for an ounce at most. Texts then only come for bigger orders, so at your first rank they stop until you turn it off.
-- The tutorial in the game shows some older numbers. Your next rank on the Orders page is the right one.
 
 ## 2. Your phone, page by page
 
@@ -53,6 +52,13 @@ Left and right change the page, up and down move, `Space` picks, `Ctrl` goes bac
 | **Turf wars** | Corners, gang blocks, truces, taxes and supply deals |
 | **Empire** | Your people, wages and bail |
 | **Ledger** | Old messages, and the way into your files |
+
+**Settings** is one press of Left before Orders: see [chapter 13](#13-turning-parts-off).
+
+Two more apps are on your phone:
+
+- **Burner** has every text from your customers, the Plug, the gangs, your lawyer and your crew. Open a person to read and answer. The game's own Messages is left alone.
+- **Fork It Over** brings you food. Four places, each with its own hours; it is paid from BuckMe and a courier brings it to where you are. Take it from him with `E`, and eat it from the wheel: Mods, then Eat.
 
 Your rank goes up with what you earn: **Ounce dealer** at $5,000, **Weight mover** at $75,000 and **Kingpin** at $500,000. Blocks and dead rivals count too.
 
@@ -124,6 +130,17 @@ A pot is $500 and a seed $300. A plant takes 30 minutes in three stages, and it 
 3. **Take it slowly.** Sell there without their leave and put a corner crew on it. Your pull grows, and at 100% the block is yours.
 4. **Take it now.** Put enough of their men down and it becomes a shootout. Finish fifteen without leaving the block. It brings heat and payback.
 
+**Strongholds.** Take a gang's last block and its house opens, with a marker on your map.
+
+1. Nine men stand outside. If one of them raises the alarm, two more groups come. Quietly, and nobody comes.
+2. With all of them down the house is yours: $700,000 to $900,000 at the door, and about a million dollars of their product inside.
+3. In TRAP, on Turf wars, pick **Keep it** or **Rob it and walk** while you are still there. Walk off without a word and you keep it.
+4. The product stays in the house until you drive it out. Bring something big: a sedan takes about 35 kg, a van over 100. Put it in with `K` and take it to a stash of yours. Robbers may come for it.
+
+A house you keep does one job. **Wholesale** sells from its store every day and buys whole kilos off you. **Armory** arms your bodyguards and gives them vests. **Motor pool** does nothing yet. Every house you keep draws the Feds and makes the other gangs angrier. A house you robbed stands empty for some days, then the old gang or a rival moves in.
+
+You also pick who runs the beaten gang: one of theirs, which can end the feud, or your own man.
+
 On your own block you earn 20% more on each sale and your corner crews 25% more.
 
 **Good to know**
@@ -132,7 +149,7 @@ On your own block you earn 20% more on each sale and your corner crews 25% more.
 
 ## 7. Staying out of jail
 
-**Heat** goes from COLD to WARM, HOT and BURNING. Bigger sales and the same corner add more. From WARM a sale can be called in. From HOT an officer next to you may search you, and when you are BURNING your labs can be raided.
+**Heat** goes from COLD to WARM, HOT and BURNING. Bigger sales and the same corner add more. From WARM a passer-by who sees a sale may call it in; with nobody in sight nobody calls. At night, and on gang blocks by day, the street cares less. From HOT an officer next to you may search you, and when you are BURNING your labs can be raided.
 
 To cool down, stop dealing. Heat falls twice as fast, about one point every three seconds. **Drop this number** on Your line takes off 40 at once, but only customers with loyalty 5 or more find you again.
 
@@ -214,6 +231,10 @@ Your health does not come all the way back by itself, and getting shot badly mak
 2. A bandage only gets you part of the way. Sleep makes you whole and refills your bandages.
 3. A doctor does it on the spot. Fifteen of them work around the map without asking questions. Customers, your crew and men you question tell you where.
 
+Lose a **fist fight** and you are only knocked out: you wake up nearby, with 10 to 30% of your cash gone and never more than $2,500. Punches take less than half of what they did, bullets two and a half times as much.
+
+Food from Fork It Over gives back some health. A Percocet from your own stock (Pack, Take one) holds a bleeding wound for about four minutes; it heals nothing. Only the first two in a game day work, and from the fourth on they hurt you.
+
 If you die you wake up at a hospital with a bill: $1,500 at your first rank, up to $20,000 as a Kingpin. A street doctor costs about a third of that, and less from your third visit.
 
 Lose the police first: neither will treat you while they are after you.
@@ -229,6 +250,7 @@ Worth knowing by heart:
 - `Y` yes to a text, `I` no, `Numpad .` later
 - `U` bandage
 - `Mouse 4` fire mode, on foot with an automatic: Auto, Burst, Semi
+- Aim and click shoots, also right in front of somebody. Push forward while you click and you hit him instead
 - `Numpad 1` your pack, `Numpad 3` your files
 - `F2` outfit bag, `B` takes it out of an open trunk or puts it back
 
@@ -238,9 +260,49 @@ The rest are in `KEYS.txt` in the download. The wheel and the fire mode need a m
 
 Don't like a part? Open TRAP and press Left once from Orders. That is the **Settings** page.
 
+The first row, **The whole mod**, turns everything off at once: the game as it came. Turn it on again and every part is as you had it. Your money, stock, turf and people are kept.
+
+Below it nearly every part has its own row. The Plug, drop-offs and questioning go with the whole mod only. A grey row is not in your version.
+
+You:
+- **Injuries**: bleeding, bandages and hospital bills. Off means the game's own health.
+- **Knocked out**: lose a fist fight and you wake up nearby with some of your cash gone, not at the hospital. Off means the hospital.
+- **Longer fist fights, deadlier bullets**: a punch takes less than half of what it did, a bullet two and a half times as much. Off means the game's own.
+- **Effects of drugs**: what taking your own product does to you. A Percocet holds a bleeding wound for a few minutes.
+- **Jacket after a vest**: the jacket a vest took off comes back on when the vest goes off.
+- **Street doctors**: patched up for cash, no questions.
+- **Waking up at a hospital**: go down and you wake up at the nearest one, the cash on you gone. Off means where the game puts you, cash and all.
+- **Backpack**, **Outfit bag** and **Food delivery**: one switch each.
+- **No honor**: your criminal profile never gets worse. Off gives back the one you had.
+
+Controls:
+- **Fire modes**, **Kicks**, **Pick up by holding** and **The wheel**: one switch each.
+
+Driving:
 - **Speedometer**: the dial at the bottom right while you drive.
 - **Brake lights at a stop**: they stay lit while you stand still.
-- **Injuries**: bleeding, bandages and hospital bills. Off means the game's own health.
+- **Smell and windows**: a car you smoked in smells, and the arrow keys move the windows.
+
+Police:
+- **Dealing heat**: deals that are seen or called in, undercover buyers, the lawyer's case. Off, your heat stands still and nobody knows of it.
+- **Traffic stops**, **Checkpoints** and **Police dogs**: one switch each.
+
+Gangs:
+- **Rivals coming for you**: gang men with a grudge.
+- **Gang wars and raids**: fights for blocks, hold-ups, hits on what is yours, police raids. Off, your blocks and truces stay as they are.
+- **Strongholds**: the gangs' own houses and their bosses.
+- **Gang men about town** and **Gang people on blocks**: one switch each.
+
+Business:
+- **Dealing on the street**: samples to strangers, and buyers who walk up to you.
+- **Orders**: customers who text you. Off, the ones who wait keep waiting until it is on again.
+- **Robbers**: buyers who rob you, and crews after a shipment.
+- **Your crew**, **Suppliers**, **Wholesale to gangs**, **Businesses**, **Drug labs** and **Trap houses**: one switch each. Off, they stand still: nothing is earned, paid or lost.
+
+Map and phone:
+- **Places on the map** and **Gang blocks on the map**: the pins and the coloured squares.
+- **Texts**: people who write to you.
+- **News**: stories about what happens in the city.
 
 Pick one to switch it. It works at once and stays that way after an update.
 
@@ -257,7 +319,7 @@ Using the designer bags from Outfit-Bag and tired of the shop pins? Open the bag
 
 1. Press `Numpad *` the moment you see it. That marks the place in the log.
 2. Close the game. Don't start it again yet, because the log is written new each time.
-3. Double-click `Report a bug.bat` in the folder you unzipped, and drag in the folder with `vodka.exe`. It reads `vise.log` there and makes `my-bug-report.txt`. It sends nothing.
+3. Double-click `Report a bug.bat` in the folder you unzipped, and drag in the folder with `vodka-continued.exe`. It reads `vise.log` there and makes `my-bug-report.txt`. It sends nothing.
 4. Read the file, then [post it here](../../issues/new/choose).
 
 Write what you were doing, what happened, what should have happened, and whether it happens every time. "The customer got in my car and holding E did nothing, twice" helps a lot. "Selling is broken" doesn't. If the game closed, also say if you were on foot, driving or flying, and which other mods you use.

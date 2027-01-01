@@ -1,4 +1,4 @@
-HUSTLECITY 0.2.0 - CREDITS AND LICENCES
+HUSTLECITY @V@ - CREDITS AND LICENCES
 
 HustleCity is based on VICEHUSTLING by sylvester, and has been changed a great deal.
   VICEHUSTLING is Copyright (c) 2026 sylvester, CC BY-NC 4.0.
@@ -6,7 +6,7 @@ HustleCity is based on VICEHUSTLING by sylvester, and has been changed a great d
   https://creativecommons.org/licenses/by-nc/4.0/
 
 Perpetuity by wShimp (github.com/wShimp/Perpetuity), MIT.
-  The rivals who remember you are adapted from it. licenses\Perpetuity-MIT.txt
+  The rivals who remember you are adapted from it, and the list of the gangs' 38 places is its own. licenses\Perpetuity-MIT.txt
 
 Outfit-Bag by 1FalseMemory (github.com/1FalseMemory/Outfit-Bag), MIT.
   The outfit bag is a changed version of his. licenses\Outfit-Bag-MIT.txt
@@ -26,9 +26,11 @@ The street names were collected with Street Names by DarthPotato.
 Made with VISE. Total Pain and the other mods it gets along with belong to their authors
 and are not included.
 
-Sorry Officer! by Keiran Ross (github.com/keiranross/SorryOfficer), GPL-3.0.
-  The traffic stops are a changed version of it: files\scripts\hc_trafficstops.luau and files\scripts\lib\hc_so_looks.luau,
-  with their full source. These two files are GPL-3.0 like the original, not CC BY-NC. licenses\SorryOfficer-GPL-3.0.txt
-  They load three small files of ours, which are MIT: hc_road, hc_dark and hc_flies. licenses\HustleCity-helpers-MIT.txt
+@STOPS@Sorry Officer! by Keiran Ross (github.com/keiranross/SorryOfficer), GPL-3.0.
+@STOPS@  The traffic stops are a changed version of it: files\scripts\hc_trafficstops.luau and files\scripts\lib\hc_so_looks.luau,
+@STOPS@  with their full source. These two files are GPL-3.0 like the original, not CC BY-NC. licenses\SorryOfficer-GPL-3.0.txt
+@STOPS@  They load four small files of ours, which are MIT: hc_road, hc_dark, hc_flies and hc_rolled. licenses\HustleCity-helpers-MIT.txt
 
+@COPS@HustleCity-TrafficStops, a separate download, is a changed version of Sorry Officer! by Keiran Ross
+@COPS@  (github.com/keiranross/SorryOfficer), GPL-3.0 like the original, with its source.
 Mods by other people that we like are in GREAT-MODS.txt. None of them are included.
